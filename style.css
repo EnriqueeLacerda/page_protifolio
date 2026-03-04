@@ -1,0 +1,170 @@
+/* Variáveis globais para facilitar a troca de cores em todo o site */
+:root {
+    --bg: #5d56be;    /* Fundo branco */
+    --text: #1a1a1a;  /* Texto quase preto para melhor leitura */
+    --gray: #fcf9f9;  /* Cinza para textos secundários e links */
+    --accent: #0bf03d;/* Cor de destaque (Preto puro) */
+}
+
+/* Configurações gerais da página */
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    /* Fontes modernas: prioriza 'Inter' ou fontes do sistema */
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    margin: 0;
+    padding: 0;
+    /* Deixa as fontes mais suaves em navegadores baseados em Safari/Chrome */
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Centraliza o conteúdo e limita a largura para leitura confortável */
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+/* Menu de navegação */
+header nav {
+    display: flex; /* Coloca os links lado a lado */
+    gap: 20px;     /* Espaçamento entre os links */
+    margin-bottom: 80px;
+}
+
+header nav a {
+    text-decoration: none;
+    color: var(--gray);
+    font-size: 0.9rem;
+    transition: color 0.3s; /* Transição suave ao mudar de cor */
+}
+
+header nav a:hover {
+    color: var(--accent); /* Escurece o link ao passar o mouse */
+}
+
+/* Seção principal (Título) */
+#hero h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    letter-spacing: -1px; /* Letras mais juntas para estilo moderno */
+}
+
+.subtitle {
+    color: var(--gray);
+    font-size: 1.1rem;
+}
+
+/* Espaçamento entre as seções (Sobre, Projetos, etc) */
+section {
+    margin-top: 80px;
+}
+
+/* Títulos das seções (SOBRE, PROJETOS) */
+h2 {
+    font-size: 0.8rem;
+    text-transform: uppercase; /* Letras maiúsculas */
+    letter-spacing: 2px;       /* Letras espalhadas */
+    color: var(--gray);
+    margin-bottom: 30px;
+}
+
+/* Bloco de cada projeto */
+.projeto-item {
+    margin-bottom: 40px;
+    border-bottom: 1px solid #eee; /* Linha fina divisória */
+    padding-bottom: 20px;
+}
+
+/* Tag de tecnologia (ex: C# / .NET) */
+.tech {
+    font-size: 0.7rem;
+    background: #f4f4f4;
+    padding: 4px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+/* Link para o repositório do projeto */
+.link-repo {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+/* Container dos ícones sociais */
+.links-sociais {
+    display: flex;
+    gap: 35px;
+    margin-top: 20px;
+}
+
+/* Estilo individual dos ícones (GitHub, LinkedIn, Outlook) */
+.links-sociais a {
+    color: var(--gray);
+    font-size: 2.4rem;  /* Ajustado de 3.4 para 2.4 para não quebrar o layout */
+    text-decoration: none;
+    transition: all 0.3s ease; /* Transição para cor e movimento */
+}
+
+/* Efeito ao passar o mouse nos ícones */
+.links-sociais a:hover {
+    color: var(--accent);
+    transform: translateY(-3px); /* Faz o ícone "pular" levemente */
+}
+
+/* Container do rodapé para organizar o conteúdo */
+footer {
+    margin-top: 100px;
+    padding-top: 40px;
+    border-top: 1px solid #f0f0f0; /* Linha sutil para separar o fim da página */
+}
+
+.contato-header {
+    margin-bottom: 50px;
+}
+
+/* Estilo dos créditos finais */
+.creditos {
+    margin-top: 60px;
+    text-align: center;
+}
+
+.creditos p {
+    font-size: 0.75rem;
+    color: var(--gray);
+    letter-spacing: 1px;
+    text-transform: lowercase; /* Mantém o estilo minimalista em minúsculo */
+}
+
+.creditos strong {
+    color: var(--accent);
+    font-weight: 600;
+}
+/* Estilo da logo no rodapé */
+.logo-rodape {
+    max-width: 350px; /* Largura controlada para não dominar a página */
+    width: 80%; /* Responsiva para telas menores */
+    height: 140px; /* Altura fixa para manter a proporção */
+    display: block;
+    margin: 0 auto;  /* Centraliza a imagem */
+    filter: grayscale(20%); /* Opcional: deixa levemente menos saturada para combinar com o minimalismo */
+    transition: filter 0.3s ease, transform 0.3s ease;
+    border-radius: 8px; /* Leve arredondamento nas bordas */
+}
+
+/* Efeito ao passar o mouse na logo */
+.logo-rodape:hover {
+    filter: grayscale(0%); /* Mostra as cores reais ao passar o mouse */
+    transform: scale(1.05); /* Leve aumento suave */
+}
+
+/* Ajuste no container para dar respiro */
+.creditos {
+    margin-top: 50px;
+    padding-bottom: 20px;
+}
